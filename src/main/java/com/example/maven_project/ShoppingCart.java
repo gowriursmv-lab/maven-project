@@ -97,6 +97,21 @@ public class ShoppingCart {
 
         throw new IllegalArgumentException("Invalid coupon");
     }
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if(number < 0){
+            return false;
+        }
+        else if(number > 0){
+            return true;
+        }
+        else {
+        	return false;
+        }
+        
+    }
+
 
     // Get product count
     public int getProductCount() {
